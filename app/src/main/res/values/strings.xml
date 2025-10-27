@@ -1,4 +1,13 @@
 <resources>
     <string name="app_name">Activities</string>
     <string name="title_send">Отправить</string>
+    <string name="navigate_up">Назад</string>
+    <string name="name">Имя</string>
+    <string name="second_name">Фамилия</string>
+    <string name="age">Возраст</string>
+    <string name="edit_profile">Редактировать профиль</string>
+    <string name="second_name_form">Фамилия</string>
+    <string name="name_form">Имя</string>
+    <string name="age_form">Возраст</string>
+    <string name="set_form">Применить</string>
 </resources>
